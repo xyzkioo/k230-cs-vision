@@ -1,0 +1,70 @@
+{
+  "../train18/cls-best.pt": {
+    "epoch": 26,
+    "val": 0.9793814420700073,
+    "fp": {
+      "total": 695,
+      "fine": 670,
+      "given": 673,
+      "coarse": 680,
+      "accepted_correct": 669,
+      "rejected": 16
+    }
+  },
+  "cls-best.pt": {
+    "epoch": 1,
+    "val": 0.9675993919372559,
+    "fp": {
+      "total": 695,
+      "fine": 663,
+      "given": 667,
+      "coarse": 674,
+      "accepted_correct": 658,
+      "rejected": 26
+    },
+    "int8": {
+      "total": 695,
+      "fine": 661,
+      "given": 665,
+      "coarse": 673,
+      "accepted_correct": 660,
+      "rejected": 24
+    },
+    "filtered": {
+      "total": 682,
+      "fine": 659,
+      "given": 659,
+      "coarse": 663,
+      "accepted_correct": 656,
+      "rejected": 16
+    }
+  },
+  "clean-best.pt": {
+    "epoch": 7,
+    "val": 0.9749631881713867,
+    "fp": {
+      "total": 695,
+      "fine": 668,
+      "given": 672,
+      "coarse": 677,
+      "accepted_correct": 664,
+      "rejected": 19
+    },
+    "int8": {
+      "total": 695,
+      "fine": 668,
+      "given": 672,
+      "coarse": 677,
+      "accepted_correct": 664,
+      "rejected": 19
+    },
+    "filtered": {
+      "total": 682,
+      "fine": 666,
+      "given": 666,
+      "coarse": 667,
+      "accepted_correct": 661,
+      "rejected": 11
+    }
+  }
+}

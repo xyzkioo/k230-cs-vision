@@ -1,0 +1,20 @@
+# Local-only large dependencies & datasets (not tracked in Git)
+deps/
+datasets/
+.venv/
+canmv_k230/
+K230BurningTool_linux_x86_64_normal_v2.2.9/
+
+# Build outputs & caches
+build/
+__pycache__/
+*.pyc
+*.o
+*.obj
+*.log
+
+# IDE / OS / runtime
+.idea/
+.vscode/
+.runtime/
+.DS_Store
